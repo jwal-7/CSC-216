@@ -1,11 +1,8 @@
 #include <iostream>
 
-#include "src/factorial.hpp"
 #include "src/HuffmanCompressor.hpp"
 
 int main() {
-  std::cout << "The factorial of 5 is " << factorial(5) << std::endl;
-
   HuffmanComp comp;
   
   std::string test = comp.compress("dogs do not spot hot pots or cats");

@@ -15,11 +15,9 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(factorial_test tests/factorial_test.cpp src/factorial.cpp)
 add_executable(main main.cpp src/factorial.cpp)
 add_executable(HuffmanCompressor_test tests/HuffmanCompressor_test.cpp src/HuffmanCompressor.hpp)
 add_executable(node_test tests/node_test.cpp src/Node.hpp)
 
-target_link_libraries(factorial_test PRIVATE Catch2::Catch2WithMain)
 target_link_libraries(HuffmanCompressor_test PRIVATE Catch2::Catch2WithMain)
 target_link_libraries(node_test PRIVATE Catch2::Catch2WithMain)
