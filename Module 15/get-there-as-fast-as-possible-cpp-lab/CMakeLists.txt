@@ -15,7 +15,9 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(factorial_test tests/factorial_test.cpp src/factorial.cpp)
-add_executable(main main.cpp src/factorial.cpp)
+add_executable(main main.cpp src/Graph.hpp)
+add_executable(graph_test tests/graph_test.cpp src/Graph.hpp)
+add_executable(finder_test tests/finder_test.cpp src/Finder.hpp)
 
-target_link_libraries(factorial_test PRIVATE Catch2::Catch2WithMain)
+target_link_libraries(graph_test PRIVATE Catch2::Catch2WithMain)
+target_link_libraries(finder_test PRIVATE Catch2::Catch2WithMain)

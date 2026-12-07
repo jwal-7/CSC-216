@@ -1,7 +1,7 @@
 #include <iostream>
 
-#include "src/factorial.hpp"
+#include "src/Graph.hpp"
 
 int main() {
-  std::cout << "The factorial of 5 is " << factorial(5) << std::endl;
+  std::cout << "blank!" << std::endl;
 }
