@@ -1,0 +1,18 @@
+Reproducing:
+ - Replicate flood fill to change colors within an array
+
+Expanding:
+End goal: make a rectangle/block/pixel on screen move across it in the terminal and be able to make it grow and shrink
+
+ideas:
+    - representing a pixel on screen
+        - use block unicode character U+2588 (█) as "pixel" within an array of spaces (acting as empty pixels) 
+        - print entire array at a time, hard coded array size
+    - growing
+        - use BFS variant of flood fill to make it grow and fill screen
+    - moving
+        - use path two pre-defined points, have the pixel change between each step
+    - shrinking
+        - reverse flood fill to make only one space remaining, or use radius to determine how many pixels are left, (1 radius = only 1 pixel on screen, 0 radius = empty screen)
+        - knows how to reverse by storing each layer changed during fill process and simply swaps all pixels by layer and prints out after changing each layer
+
